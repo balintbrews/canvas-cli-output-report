@@ -1,0 +1,13 @@
+$ canvas push --yes --include-content-templates=false
+
+┌   Drupal Canvas  push
+│
+▲  --include-content-templates=false is deprecated and will be removed in a future release. Use --no-content-templates t
+o exclude content templates.
+│
+●  Local content templates were found but excluded by deprecated --include-content-templates=false. Remove that flag, or
+ use --no-content-templates when you want to exclude them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

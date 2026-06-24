@@ -1,0 +1,1 @@
+$ ddev exec bash -lc rm -rf web/sites/default/files/canvas/assets && mkdir -p web/sites/default/files/canvas && : > web/sites/default/files/canvas/assets

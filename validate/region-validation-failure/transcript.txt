@@ -1,0 +1,18 @@
+$ canvas validate
+
+┌   Drupal Canvas  validate
+│
+◇  Validated components
+│
+◇  Validated global regions
+│
+│  Components
+│  Valid: button, card
+│
+│  Global regions
+│  Failed
+│    ✗ header
+│      elements.c1a6ad82-1f20-44de-bac1-c6b0d06253b6.type:
+│      Invalid input
+│
+└  Validation failed

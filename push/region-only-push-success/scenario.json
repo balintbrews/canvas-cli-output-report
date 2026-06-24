@@ -1,0 +1,67 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "region-only-push-success",
+    "title": "Region-only push success",
+    "outputPath": "No local components exist, but a valid global region is pushed while component, Tailwind CSS, and dependency work is skipped."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-content-templates",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-content-templates",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/region-only-push-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "No components found. Skipping component and global CSS push.",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed global regions",
+      "found": true
+    },
+    {
+      "checkpoint": "Push completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/region-only-push-success",
+    "transcript": "artifacts/cli-output/push/region-only-push-success/transcript.txt",
+    "screen": "artifacts/cli-output/push/region-only-push-success/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/region-only-push-success/run.termctrl",
+    "metadata": "artifacts/cli-output/push/region-only-push-success/scenario.json",
+    "resetLog": "artifacts/cli-output/push/region-only-push-success/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T18:05:41.080Z",
+  "endedAt": "2026-06-23T18:07:38.407Z"
+}

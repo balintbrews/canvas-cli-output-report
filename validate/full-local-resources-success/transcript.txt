@@ -1,0 +1,25 @@
+$ canvas validate
+
+┌   Drupal Canvas  validate
+│
+◇  Validated components
+│
+◇  Validated pages
+│
+◇  Validated content templates
+│
+◇  Validated global regions
+│
+│  Components
+│  Valid: button, card
+│
+│  Pages
+│  Valid: Home
+│
+│  Content templates
+│  Valid: article-full
+│
+│  Global regions
+│  Valid: header
+│
+└  Validation completed

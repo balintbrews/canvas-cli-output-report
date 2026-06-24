@@ -1,0 +1,79 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "content-template-preparation-failure",
+    "title": "Content template preparation failure",
+    "outputPath": "A valid content template reaches preparation, then fails because legacy $state prop pointers are no longer supported."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/content-template-preparation-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed components",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed content templates",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "Legacy \"$state\" pointers",
+      "found": true
+    },
+    {
+      "checkpoint": "button.label",
+      "found": true
+    },
+    {
+      "checkpoint": "Push incomplete",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/content-template-preparation-failure",
+    "transcript": "artifacts/cli-output/push/content-template-preparation-failure/transcript.txt",
+    "screen": "artifacts/cli-output/push/content-template-preparation-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/content-template-preparation-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/push/content-template-preparation-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/push/content-template-preparation-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T21:12:15.438Z",
+  "endedAt": "2026-06-23T21:14:09.572Z"
+}

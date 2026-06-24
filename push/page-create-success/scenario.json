@@ -1,0 +1,83 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "page-create-success",
+    "title": "Page create success",
+    "outputPath": "A valid local page is created on a blank site with no local components."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/page-create-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "No components found. Skipping component and global CSS push.",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Page",
+      "found": true
+    },
+    {
+      "checkpoint": "Create",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed pages",
+      "found": true
+    },
+    {
+      "checkpoint": "Landing page",
+      "found": true
+    },
+    {
+      "checkpoint": "Created",
+      "found": true
+    },
+    {
+      "checkpoint": "Push completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/page-create-success",
+    "transcript": "artifacts/cli-output/push/page-create-success/transcript.txt",
+    "screen": "artifacts/cli-output/push/page-create-success/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/page-create-success/run.termctrl",
+    "metadata": "artifacts/cli-output/push/page-create-success/scenario.json",
+    "resetLog": "artifacts/cli-output/push/page-create-success/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T12:54:37.198Z",
+  "endedAt": "2026-06-23T12:56:33.134Z"
+}

@@ -1,0 +1,71 @@
+{
+  "command": "build",
+  "scenario": {
+    "slug": "custom-roots-success",
+    "title": "Custom roots build success",
+    "outputPath": "--dir, --alias-base-dir, and --output-dir build a fixture with non-default component, alias, global CSS, and output paths."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas build --yes --dir app/widgets --alias-base-dir app --output-dir custom-dist",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js build --yes --dir app/widgets --alias-base-dir app --output-dir custom-dist",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/build/custom-roots-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas build",
+      "found": true
+    },
+    {
+      "checkpoint": "Discovered components",
+      "found": true
+    },
+    {
+      "checkpoint": "Succeeded: banner, cta",
+      "found": true
+    },
+    {
+      "checkpoint": "Built assets",
+      "found": true
+    },
+    {
+      "checkpoint": "Generated canvas-manifest.json",
+      "found": true
+    },
+    {
+      "checkpoint": "0 vendor packages",
+      "found": true
+    },
+    {
+      "checkpoint": "2 local imports",
+      "found": true
+    },
+    {
+      "checkpoint": "Build completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/build/custom-roots-success",
+    "transcript": "artifacts/cli-output/build/custom-roots-success/transcript.txt",
+    "screen": "artifacts/cli-output/build/custom-roots-success/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/build/custom-roots-success/run.termctrl",
+    "metadata": "artifacts/cli-output/build/custom-roots-success/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:26.353Z",
+  "endedAt": "2026-06-24T08:07:28.459Z"
+}

@@ -1,0 +1,55 @@
+{
+  "command": "build",
+  "scenario": {
+    "slug": "no-components",
+    "title": "No components to build",
+    "outputPath": "An empty component directory reports zero components and exits without building assets."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas build --yes",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js build --yes",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/build/no-components/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas build",
+      "found": true
+    },
+    {
+      "checkpoint": "Discovered components",
+      "found": true
+    },
+    {
+      "checkpoint": "No components found. Nothing to build.",
+      "found": true
+    },
+    {
+      "checkpoint": "Nothing to build",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/build/no-components",
+    "transcript": "artifacts/cli-output/build/no-components/transcript.txt",
+    "screen": "artifacts/cli-output/build/no-components/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/build/no-components/run.termctrl",
+    "metadata": "artifacts/cli-output/build/no-components/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:21.599Z",
+  "endedAt": "2026-06-24T08:07:23.669Z"
+}

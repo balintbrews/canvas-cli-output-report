@@ -1,0 +1,10 @@
+[
+  {
+    "waitFor": "Enter the component name",
+    "mark": "name-prompt",
+    "send": [
+      "text:prompt-card",
+      "enter"
+    ]
+  }
+]

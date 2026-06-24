@@ -1,0 +1,96 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "page-preparation-file-read-failure",
+    "title": "Page preparation file read failure",
+    "outputPath": "A page validates, then its file becomes invalid before preparation."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/page-preparation-file-read-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "No components found. Skipping component and global CSS push.",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "volatile",
+      "found": true
+    },
+    {
+      "checkpoint": "Page",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed pages",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "Unexpected token",
+      "found": true
+    },
+    {
+      "checkpoint": "Push failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/page-preparation-file-read-failure",
+    "transcript": "artifacts/cli-output/push/page-preparation-file-read-failure/transcript.txt",
+    "screen": "artifacts/cli-output/push/page-preparation-file-read-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/page-preparation-file-read-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/push/page-preparation-file-read-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/push/page-preparation-file-read-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [
+      "artifacts/cli-output/push/page-preparation-file-read-failure/pre-run/page-preparation-fifo/pre-run.log"
+    ],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [
+    {
+      "slug": "page-preparation-fifo",
+      "title": "Create volatile page FIFO",
+      "visibleCommand": "bash -lc \nmkdir -p pages\nrm -f pages/volatile.json\nmkfifo pages/volatile.json\nnohup node <<'NODE' >/tmp/canvas-page-prep-fifo.log 2>&1 &\nconst fs = require('fs');\nconst sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));\nconst target = 'pages/volatile.json';\nconst valid = JSON.stringify({\n  title: 'Volatile page',\n  path: '/volatile',\n  elements: {},\n}) + '\\n';\n(async () => {\n  fs.writeFileSync(target, valid);\n  await sleep(250);\n  fs.writeFileSync(target, valid);\n  await sleep(250);\n  fs.writeFileSync(target, 'not valid json\\n');\n})().catch((error) => {\n  console.error(error);\n  process.exit(1);\n});\nNODE\n",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [],
+      "workspace": "artifacts/cli-output/push/page-preparation-file-read-failure/workspace",
+      "log": "artifacts/cli-output/push/page-preparation-file-read-failure/pre-run/page-preparation-fifo/pre-run.log"
+    }
+  ],
+  "startedAt": "2026-06-23T20:46:27.395Z",
+  "endedAt": "2026-06-23T20:48:34.452Z"
+}

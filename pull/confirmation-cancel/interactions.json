@@ -1,0 +1,10 @@
+[
+  {
+    "waitFor": "Pull from",
+    "mark": "confirmation-prompt",
+    "send": [
+      "text:n",
+      "enter"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+$ canvas logout --site-url http://example.local
+
+┌   Drupal Canvas  logout
+│
+●  Credentials removed: http://example.local
+│
+└  Logout completed

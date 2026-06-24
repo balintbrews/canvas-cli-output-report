@@ -1,0 +1,67 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "global-region-validation-failure",
+    "title": "Global region validation failure",
+    "outputPath": "A malformed local global region file fails validation and aborts before push."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-content-templates",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-content-templates",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/global-region-validation-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed global regions",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "must have required property 'elements'",
+      "found": true
+    },
+    {
+      "checkpoint": "Push failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/global-region-validation-failure",
+    "transcript": "artifacts/cli-output/push/global-region-validation-failure/transcript.txt",
+    "screen": "artifacts/cli-output/push/global-region-validation-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/global-region-validation-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/push/global-region-validation-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/push/global-region-validation-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T18:01:52.467Z",
+  "endedAt": "2026-06-23T18:03:49.539Z"
+}

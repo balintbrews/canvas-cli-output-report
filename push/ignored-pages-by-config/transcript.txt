@@ -1,0 +1,9 @@
+$ canvas push --yes
+
+┌   Drupal Canvas  push
+│
+●  Local pages were found but excluded by "sync.pages": false in canvas.config.json. Set it to true to push them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

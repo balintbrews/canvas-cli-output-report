@@ -1,0 +1,13 @@
+$ canvas reconcile-media --help
+Usage: canvas reconcile-media [options]
+
+upload supported external media from pages and content templates to Drupal and store its provenance
+
+Options:
+  --client-id <id>          Client ID
+  --client-secret <secret>  Client Secret
+  --site-url <url>          Site URL
+  --scope <scope>           Scope
+  -d, --dir <directory>     Component directory
+  -y, --yes                 Skip confirmation prompts
+  -h, --help                display help for command

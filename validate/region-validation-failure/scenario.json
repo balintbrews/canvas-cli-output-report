@@ -1,0 +1,71 @@
+{
+  "command": "validate",
+  "scenario": {
+    "slug": "region-validation-failure",
+    "title": "Global region validation failure",
+    "outputPath": "A global region referencing an unknown component reports a failed region result and exits nonzero."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas validate",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js validate",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/validate/region-validation-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas validate",
+      "found": true
+    },
+    {
+      "checkpoint": "Validated components",
+      "found": true
+    },
+    {
+      "checkpoint": "Validated global regions",
+      "found": true
+    },
+    {
+      "checkpoint": "Global regions",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "header",
+      "found": true
+    },
+    {
+      "checkpoint": "Invalid input",
+      "found": true
+    },
+    {
+      "checkpoint": "Validation failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/validate/region-validation-failure",
+    "transcript": "artifacts/cli-output/validate/region-validation-failure/transcript.txt",
+    "screen": "artifacts/cli-output/validate/region-validation-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/validate/region-validation-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/validate/region-validation-failure/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:34.542Z",
+  "endedAt": "2026-06-24T08:07:36.007Z"
+}

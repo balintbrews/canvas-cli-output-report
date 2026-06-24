@@ -1,0 +1,24 @@
+$ canvas pull --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  pull
+│
+◇  Fetched remote data
+│
+│  Plan
+│  Components: 12 pull (11 new, 1 existing)
+│  Assets: global CSS pull
+│
+▲  Pulled components
+│
+│  Succeeded: footer, grid, header, heading, hero, image-feature, logo, navigation, paragraph, pricing-table, section
+│
+│  Failed
+│    ✗ card
+│      EACCES: permission denied, open '/Users/balint/Projects/canvas-cli-output-verifier/artifacts/cli-output/pull/comp
+onent-write-failure/workspace/src/components/card/component.yml'
+│
+◇  Pulled assets
+│
+│  Succeeded: global.css
+│
+└  Pull incomplete

@@ -1,0 +1,63 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "ignored-regions-by-no-flag",
+    "title": "Ignored global regions by --no-regions",
+    "outputPath": "Local global regions exist, but --no-regions excludes them before push planning."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/ignored-regions-by-no-flag/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Local global regions were found but excluded by --no-regions. Remove that flag to push them.",
+      "found": true
+    },
+    {
+      "checkpoint": "No components, pages, content templates, or global regions found for the enabled sync settings.",
+      "found": true
+    },
+    {
+      "checkpoint": "Nothing to push",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/ignored-regions-by-no-flag",
+    "transcript": "artifacts/cli-output/push/ignored-regions-by-no-flag/transcript.txt",
+    "screen": "artifacts/cli-output/push/ignored-regions-by-no-flag/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/ignored-regions-by-no-flag/run.termctrl",
+    "metadata": "artifacts/cli-output/push/ignored-regions-by-no-flag/scenario.json",
+    "resetLog": "artifacts/cli-output/push/ignored-regions-by-no-flag/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T13:19:12.557Z",
+  "endedAt": "2026-06-23T13:21:08.991Z"
+}

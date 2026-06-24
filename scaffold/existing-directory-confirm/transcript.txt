@@ -1,0 +1,17 @@
+$ canvas scaffold --name existing
+
+┌   Drupal Canvas  scaffold
+│
+◇  The "src/components/existing" directory is not empty. Do you want to proceed and potentially overwrite existing
+files?
+│  Yes
+│
+◇  Created component
+│
+│  Created: existing
+│  Directory: src/components/existing
+│  Component metadata: src/components/existing/component.yml
+│  Source file: src/components/existing/index.jsx
+│  CSS file: src/components/existing/index.css
+│
+└  Scaffold completed

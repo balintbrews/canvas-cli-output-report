@@ -1,0 +1,12 @@
+$ canvas build --help
+Usage: canvas build [options]
+
+build local components and Tailwind CSS assets
+
+Options:
+  -d, --dir <directory>         Directory to scan for components (defaults to componentDir from canvas.config.json or
+                                src/components).
+  --alias-base-dir <directory>  Base directory for module resolution.
+  --output-dir <directory>      Build output directory.
+  -y, --yes                     Skip confirmation prompts
+  -h, --help                    display help for command

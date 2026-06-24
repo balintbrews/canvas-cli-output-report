@@ -1,0 +1,75 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "content-template-validation-failure",
+    "title": "Content template validation failure",
+    "outputPath": "A malformed local content template fails schema validation and aborts before preparation."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/content-template-validation-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "No components found. Skipping component and global CSS push.",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed content templates",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "must have required property 'label'",
+      "found": true
+    },
+    {
+      "checkpoint": "Push failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/content-template-validation-failure",
+    "transcript": "artifacts/cli-output/push/content-template-validation-failure/transcript.txt",
+    "screen": "artifacts/cli-output/push/content-template-validation-failure/screen.png",
+    "video": "artifacts/cli-output/push/content-template-validation-failure/run.mp4",
+    "recording": "artifacts/cli-output/push/content-template-validation-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/push/content-template-validation-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/push/content-template-validation-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T19:51:26.511Z",
+  "endedAt": "2026-06-23T19:53:17.426Z"
+}

@@ -1,0 +1,102 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "component-update-success",
+    "title": "Component update success",
+    "outputPath": "Remote components already exist, so the recorded push plans and executes updates."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/component-update-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Update",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed components",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed dependencies",
+      "found": true
+    },
+    {
+      "checkpoint": "Updated",
+      "found": true
+    },
+    {
+      "checkpoint": "Push completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/component-update-success",
+    "transcript": "artifacts/cli-output/push/component-update-success/transcript.txt",
+    "screen": "artifacts/cli-output/push/component-update-success/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/component-update-success/run.termctrl",
+    "metadata": "artifacts/cli-output/push/component-update-success/scenario.json",
+    "resetLog": "artifacts/cli-output/push/component-update-success/reset.log",
+    "setupLogs": [
+      "artifacts/cli-output/push/component-update-success/setup/seed-components/setup.log"
+    ],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [
+    {
+      "command": "push",
+      "slug": "seed-components",
+      "title": "Seed remote components",
+      "visibleCommand": "canvas push --yes --no-pages --no-content-templates --no-regions",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [
+        {
+          "checkpoint": "Pushed components",
+          "found": true
+        },
+        {
+          "checkpoint": "Created: button, card",
+          "found": true
+        },
+        {
+          "checkpoint": "Push completed",
+          "found": true
+        }
+      ],
+      "workspace": "artifacts/cli-output/push/component-update-success/setup/seed-components/workspace",
+      "log": "artifacts/cli-output/push/component-update-success/setup/seed-components/setup.log"
+    }
+  ],
+  "preRun": [],
+  "startedAt": "2026-06-23T13:45:40.199Z",
+  "endedAt": "2026-06-23T13:47:41.291Z"
+}

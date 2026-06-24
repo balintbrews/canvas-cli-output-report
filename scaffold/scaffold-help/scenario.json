@@ -1,0 +1,55 @@
+{
+  "command": "scaffold",
+  "scenario": {
+    "slug": "scaffold-help",
+    "title": "Scaffold command help",
+    "outputPath": "The scaffold subcommand prints its usage, description, and local scaffold options."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas scaffold --help",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js scaffold --help",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/scaffold/scaffold-help/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Usage: canvas scaffold [options]",
+      "found": true
+    },
+    {
+      "checkpoint": "create a new code component scaffold for Drupal Canvas",
+      "found": true
+    },
+    {
+      "checkpoint": "--name <n>",
+      "found": true
+    },
+    {
+      "checkpoint": "--dir <directory>",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/scaffold/scaffold-help",
+    "transcript": "artifacts/cli-output/scaffold/scaffold-help/transcript.txt",
+    "screen": "artifacts/cli-output/scaffold/scaffold-help/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/scaffold/scaffold-help/run.termctrl",
+    "metadata": "artifacts/cli-output/scaffold/scaffold-help/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:19.110Z",
+  "endedAt": "2026-06-24T08:07:21.488Z"
+}

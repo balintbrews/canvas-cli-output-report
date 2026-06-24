@@ -1,0 +1,7 @@
+$ canvas reconcile-media --yes
+
+┌   Drupal Canvas  reconcile media
+│
+●  No unreconciled media found.
+│
+└  Media reconciliation skipped

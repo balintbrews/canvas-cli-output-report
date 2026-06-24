@@ -1,0 +1,68 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "ignored-pages-by-env",
+    "title": "Ignored pages by CANVAS_INCLUDE_PAGES=false",
+    "outputPath": "Local pages exist, but deprecated CANVAS_INCLUDE_PAGES=false excludes them and emits migration guidance."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "CANVAS_INCLUDE_PAGES=false canvas push --yes",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> CANVAS_INCLUDE_PAGES=false node packages/cli/dist/index.js push --yes",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>",
+      "CANVAS_INCLUDE_PAGES": "false"
+    },
+    "cwd": "artifacts/cli-output/push/ignored-pages-by-env/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "CANVAS_INCLUDE_PAGES is deprecated. Set \"sync.pages\" in canvas.config.json instead.",
+      "found": true
+    },
+    {
+      "checkpoint": "Add \"sync.pages\": false to canvas.config.json to persist this setting.",
+      "found": true
+    },
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Local pages were found but excluded by deprecated CANVAS_INCLUDE_PAGES=false.",
+      "found": true
+    },
+    {
+      "checkpoint": "Nothing to push",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/ignored-pages-by-env",
+    "transcript": "artifacts/cli-output/push/ignored-pages-by-env/transcript.txt",
+    "screen": "artifacts/cli-output/push/ignored-pages-by-env/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/ignored-pages-by-env/run.termctrl",
+    "metadata": "artifacts/cli-output/push/ignored-pages-by-env/scenario.json",
+    "resetLog": "artifacts/cli-output/push/ignored-pages-by-env/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T12:50:39.591Z",
+  "endedAt": "2026-06-23T12:52:38.555Z"
+}

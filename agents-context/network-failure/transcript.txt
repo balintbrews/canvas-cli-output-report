@@ -1,0 +1,13 @@
+$ CANVAS_SITE_URL=http://127.0.0.1:9 CANVAS_ACCESS_TOKEN=test-token canvas agents-context
+
+┌   Drupal Canvas  agents-context
+│
+▲  Agents context pull failed
+│
+│  Failed
+│    ✗ Agents context pull failed
+│      No response from: http://127.0.0.1:9
+│
+│      Check your site URL and internet connection.
+│
+└  Agents context pull failed

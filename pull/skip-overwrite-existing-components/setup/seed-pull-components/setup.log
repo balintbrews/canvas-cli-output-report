@@ -1,0 +1,20 @@
+$ canvas pull --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  pull 
+[?25l│
+◒  Fetching remote data[999D[J◐  Fetching remote data[999D[J◓  Fetching remote data[999D[J◑  Fetching remote data[999D[J◒  Fetching remote data[999D[J◐  Fetching remote data[999D[J◓  Fetching remote data[999D[J◑  Fetching remote data[999D[J◒  Fetching remote data.[999D[J◇  Fetched remote data
+[?25h│
+│  Plan
+│  Components: 12 pull (12 new)
+│  Assets: global CSS pull
+[?25l│
+[999D[J◇  Pulled components
+[?25h│
+│  Succeeded: card, footer, grid, header, heading, hero, image-feature, logo, navigation, paragraph, pricing-table, section
+[?25l│
+[999D[J◇  Pulled assets
+[?25h│
+│  Succeeded: global.css
+│
+└  Pull completed
+

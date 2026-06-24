@@ -1,0 +1,14 @@
+$ canvas pull --yes --skip-overwrite --no-pages --no-regions
+
+┌   Drupal Canvas  pull
+│
+◇  Fetched remote data
+│
+│  Plan
+│  Content templates: 1 pull (1 existing)
+│
+◇  Pulled content templates
+│
+│  Skipped (already exists): Article content items — Full content view
+│
+└  Pull completed

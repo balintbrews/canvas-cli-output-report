@@ -1,0 +1,1 @@
+$ ddev drush ev $entity = \Drupal::entityTypeManager()->getStorage('asset_library')->load('global'); if ($entity) { $entity->delete(); }

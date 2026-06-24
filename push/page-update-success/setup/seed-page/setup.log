@@ -1,0 +1,15 @@
+$ canvas push --yes --no-content-templates --no-regions
+
+┌   Drupal Canvas  push 
+│
+●  No components found. Skipping component and global CSS push.
+│
+│  Plan
+│  Pages: 1 create
+[?25l│
+◒  Pushing pages[999D[J◇  Pushed pages
+[?25h│
+│  Created: Landing page
+│
+└  ✓ Push completed
+

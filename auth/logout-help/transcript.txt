@@ -1,0 +1,8 @@
+$ canvas logout --help
+Usage: canvas logout [options]
+
+remove stored credentials for a Canvas site
+
+Options:
+  --site-url <url>  Canvas site URL
+  -h, --help        display help for command

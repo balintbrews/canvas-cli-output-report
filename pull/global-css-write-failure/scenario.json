@@ -1,0 +1,91 @@
+{
+  "command": "pull",
+  "scenario": {
+    "slug": "global-css-write-failure",
+    "title": "Global CSS write failure",
+    "outputPath": "A read-only local global CSS file causes the global CSS asset write to fail while component pull results still report."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "example",
+    "command": [
+      "ddev",
+      "si"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas pull --yes --no-pages --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js pull --yes --no-pages --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/pull/global-css-write-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas pull",
+      "found": true
+    },
+    {
+      "checkpoint": "Fetched remote data",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled components",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled assets",
+      "found": true
+    },
+    {
+      "checkpoint": "global.css",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "EACCES",
+      "found": true
+    },
+    {
+      "checkpoint": "Pull incomplete",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/pull/global-css-write-failure",
+    "transcript": "artifacts/cli-output/pull/global-css-write-failure/transcript.txt",
+    "screen": "artifacts/cli-output/pull/global-css-write-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/pull/global-css-write-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/pull/global-css-write-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/pull/global-css-write-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [
+      "artifacts/cli-output/pull/global-css-write-failure/pre-run/make-global-css-read-only/pre-run.log"
+    ],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [
+    {
+      "slug": "make-global-css-read-only",
+      "title": "Make global CSS read-only",
+      "visibleCommand": "bash -lc chmod 400 src/global.css",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [],
+      "workspace": "artifacts/cli-output/pull/global-css-write-failure/workspace",
+      "log": "artifacts/cli-output/pull/global-css-write-failure/pre-run/make-global-css-read-only/pre-run.log"
+    }
+  ],
+  "startedAt": "2026-06-24T10:06:33.758Z",
+  "endedAt": "2026-06-24T10:08:31.273Z"
+}

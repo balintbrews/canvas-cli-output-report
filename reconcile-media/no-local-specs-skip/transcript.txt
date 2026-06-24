@@ -1,0 +1,7 @@
+$ canvas reconcile-media --yes
+
+┌   Drupal Canvas  reconcile media
+│
+▲  No local pages or content templates found.
+│
+└  Media reconciliation skipped

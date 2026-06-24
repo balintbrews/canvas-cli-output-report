@@ -1,0 +1,67 @@
+{
+  "command": "validate",
+  "scenario": {
+    "slug": "component-validation-failure",
+    "title": "Component validation failure",
+    "outputPath": "Unsupported imports and component hierarchy errors report failed component validation results."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas validate",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js validate",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/validate/component-validation-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas validate",
+      "found": true
+    },
+    {
+      "checkpoint": "Validated components",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "component-helper-import-example",
+      "found": true
+    },
+    {
+      "checkpoint": "component-imports",
+      "found": true
+    },
+    {
+      "checkpoint": "component-no-hierarchy",
+      "found": true
+    },
+    {
+      "checkpoint": "Validation failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/validate/component-validation-failure",
+    "transcript": "artifacts/cli-output/validate/component-validation-failure/transcript.txt",
+    "screen": "artifacts/cli-output/validate/component-validation-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/validate/component-validation-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/validate/component-validation-failure/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:29.255Z",
+  "endedAt": "2026-06-24T08:07:31.099Z"
+}

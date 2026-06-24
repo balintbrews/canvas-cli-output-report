@@ -1,0 +1,51 @@
+{
+  "command": "reconcile-media",
+  "scenario": {
+    "slug": "no-unreconciled-media-skip",
+    "title": "No unreconciled media skip",
+    "outputPath": "Local specs exist, but all media props already use local Drupal-style URLs, so reconciliation exits without API work."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas reconcile-media --yes",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js reconcile-media --yes",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/reconcile-media/no-unreconciled-media-skip/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas reconcile media",
+      "found": true
+    },
+    {
+      "checkpoint": "No unreconciled media found.",
+      "found": true
+    },
+    {
+      "checkpoint": "Media reconciliation skipped",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/reconcile-media/no-unreconciled-media-skip",
+    "transcript": "artifacts/cli-output/reconcile-media/no-unreconciled-media-skip/transcript.txt",
+    "screen": "artifacts/cli-output/reconcile-media/no-unreconciled-media-skip/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/reconcile-media/no-unreconciled-media-skip/run.termctrl",
+    "metadata": "artifacts/cli-output/reconcile-media/no-unreconciled-media-skip/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:23.581Z",
+  "endedAt": "2026-06-24T08:07:25.401Z"
+}

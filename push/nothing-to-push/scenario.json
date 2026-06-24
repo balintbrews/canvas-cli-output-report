@@ -1,0 +1,59 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "nothing-to-push",
+    "title": "Nothing to push",
+    "outputPath": "Early exit when no local resources exist for the enabled sync settings."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/nothing-to-push/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "No components, pages, content templates, or global regions found for the enabled sync settings.",
+      "found": true
+    },
+    {
+      "checkpoint": "Nothing to push",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/nothing-to-push",
+    "transcript": "artifacts/cli-output/push/nothing-to-push/transcript.txt",
+    "screen": "artifacts/cli-output/push/nothing-to-push/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/nothing-to-push/run.termctrl",
+    "metadata": "artifacts/cli-output/push/nothing-to-push/scenario.json",
+    "resetLog": "artifacts/cli-output/push/nothing-to-push/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T12:43:07.179Z",
+  "endedAt": "2026-06-23T12:44:52.721Z"
+}

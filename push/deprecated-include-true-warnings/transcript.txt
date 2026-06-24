@@ -1,0 +1,13 @@
+$ canvas push --yes --include-pages --include-content-templates --include-regions
+
+┌   Drupal Canvas  push
+│
+▲  --include-pages is deprecated because pages are included by default. Remove this flag.
+│
+▲  --include-content-templates is deprecated because content templates are included by default. Remove this flag.
+│
+▲  --include-regions is deprecated because global regions are included by default. Remove this flag.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

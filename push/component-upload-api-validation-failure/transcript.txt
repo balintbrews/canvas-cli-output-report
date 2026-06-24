@@ -1,0 +1,16 @@
+$ canvas push --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 1 create
+│
+▲  Pushed components
+│
+│  Failed
+│    ✗ button
+│      The component "canvas:button" uses non-string types for properties: image.
+│
+│      [props.image.$ref] '$ref' is not a supported key.
+│
+└  ✗ Push failed

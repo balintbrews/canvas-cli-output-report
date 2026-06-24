@@ -1,0 +1,17 @@
+$ canvas push --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 1 update, 1 delete
+│
+◇  Pushed components
+│
+│  Updated: button
+│  Deleted: card
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+└  ✓ Push completed

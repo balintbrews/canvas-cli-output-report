@@ -1,0 +1,9 @@
+$ canvas validate --help
+Usage: canvas validate [options]
+
+validate local components and pages
+
+Options:
+  -d, --dir <directory>  Component directory to validate the components in
+  --fix                  Apply available automatic fixes for linting issues (default: false)
+  -h, --help             display help for command

@@ -1,0 +1,10 @@
+[
+  {
+    "waitFor": "Push these changes to",
+    "mark": "confirmation-prompt",
+    "send": [
+      "text:n",
+      "enter"
+    ]
+  }
+]

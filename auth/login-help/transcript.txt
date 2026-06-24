@@ -1,0 +1,10 @@
+$ canvas login --help
+Usage: canvas login [options]
+
+log in to a Canvas site via browser (OAuth 2.0 authorization code + PKCE)
+
+Options:
+  --site-url <url>  Canvas site URL
+  --port <number>   Local callback port (default: 4444)
+  --client-id <id>  OAuth client ID (overrides auto-discovery)
+  -h, --help        display help for command

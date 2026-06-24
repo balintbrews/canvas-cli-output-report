@@ -1,0 +1,16 @@
+$ canvas push --yes --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+●  No components found. Skipping component and global CSS push.
+│
+│  Plan
+│  Global regions: 1 update, 1 delete
+│
+▲  Pushed global regions
+│
+│  Failed
+│    ✗ header
+│      must have required property 'elements'
+│
+└  ✗ Push failed

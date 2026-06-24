@@ -1,0 +1,90 @@
+{
+  "command": "pull",
+  "scenario": {
+    "slug": "default-example-success",
+    "title": "Default example-site pull success",
+    "outputPath": "Default pull includes components, global CSS, pages, and global regions from the example site."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "example",
+    "command": [
+      "ddev",
+      "si"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas pull --yes",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js pull --yes",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/pull/default-example-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas pull",
+      "found": true
+    },
+    {
+      "checkpoint": "Fetched remote data",
+      "found": true
+    },
+    {
+      "checkpoint": "component",
+      "found": true
+    },
+    {
+      "checkpoint": "global CSS",
+      "found": true
+    },
+    {
+      "checkpoint": "Pages: 7 pull (7 new)",
+      "found": true
+    },
+    {
+      "checkpoint": "Global regions: 2 pull (2 new)",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled components",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled assets",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled pages",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled global regions",
+      "found": true
+    },
+    {
+      "checkpoint": "Pull completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/pull/default-example-success",
+    "transcript": "artifacts/cli-output/pull/default-example-success/transcript.txt",
+    "screen": "artifacts/cli-output/pull/default-example-success/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/pull/default-example-success/run.termctrl",
+    "metadata": "artifacts/cli-output/pull/default-example-success/scenario.json",
+    "resetLog": "artifacts/cli-output/pull/default-example-success/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T09:51:14.291Z",
+  "endedAt": "2026-06-24T09:53:19.045Z"
+}

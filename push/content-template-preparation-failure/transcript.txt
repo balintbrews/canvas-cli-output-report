@@ -1,0 +1,25 @@
+$ canvas push --yes --no-pages --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 1 create
+│  Content templates: 1 create
+│
+◇  Pushed components
+│
+│  Created: button
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+▲  Pushed content templates
+│
+│  Failed
+│    ✗ Article legacy state (node.article.full.json)
+│      Legacy "$state" pointers are no longer supported in authored files. Run `canvas pull` to regenerate, or replace e
+ach pointer with a prop-source object (e.g. {"sourceType":"entity-field","expression":"…"}). Affected props: button.labe
+l.
+│
+└  ✗ Push incomplete

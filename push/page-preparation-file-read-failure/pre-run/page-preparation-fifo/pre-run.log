@@ -1,0 +1,25 @@
+$ bash -lc 
+mkdir -p pages
+rm -f pages/volatile.json
+mkfifo pages/volatile.json
+nohup node <<'NODE' >/tmp/canvas-page-prep-fifo.log 2>&1 &
+const fs = require('fs');
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const target = 'pages/volatile.json';
+const valid = JSON.stringify({
+  title: 'Volatile page',
+  path: '/volatile',
+  elements: {},
+}) + '\n';
+(async () => {
+  fs.writeFileSync(target, valid);
+  await sleep(250);
+  fs.writeFileSync(target, valid);
+  await sleep(250);
+  fs.writeFileSync(target, 'not valid json\n');
+})().catch((error) => {
+  console.error(error);
+  process.exit(1);
+});
+NODE
+

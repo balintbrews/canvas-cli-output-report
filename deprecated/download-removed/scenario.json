@@ -1,0 +1,47 @@
+{
+  "command": "deprecated",
+  "scenario": {
+    "slug": "download-removed",
+    "title": "Removed download command",
+    "outputPath": "The hidden download command exits nonzero and points users to canvas pull."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas download",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js download",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/deprecated/download-removed/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "The `canvas download` command has been removed.",
+      "found": true
+    },
+    {
+      "checkpoint": "Use `canvas pull` instead.",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/deprecated/download-removed",
+    "transcript": "artifacts/cli-output/deprecated/download-removed/transcript.txt",
+    "screen": "artifacts/cli-output/deprecated/download-removed/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/deprecated/download-removed/run.termctrl",
+    "metadata": "artifacts/cli-output/deprecated/download-removed/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:19.635Z",
+  "endedAt": "2026-06-24T08:07:22.388Z"
+}

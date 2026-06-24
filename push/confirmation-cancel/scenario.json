@@ -1,0 +1,63 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "confirmation-cancel",
+    "title": "Confirmation cancellation",
+    "outputPath": "Interactive confirmation prompt is declined before any push starts."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --no-pages --no-content-templates",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --no-pages --no-content-templates",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/confirmation-cancel/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Push these changes to",
+      "found": true
+    },
+    {
+      "checkpoint": "Operation cancelled",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/confirmation-cancel",
+    "transcript": "artifacts/cli-output/push/confirmation-cancel/transcript.txt",
+    "screen": "artifacts/cli-output/push/confirmation-cancel/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/confirmation-cancel/run.termctrl",
+    "metadata": "artifacts/cli-output/push/confirmation-cancel/scenario.json",
+    "resetLog": "artifacts/cli-output/push/confirmation-cancel/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": "artifacts/cli-output/push/confirmation-cancel/interactions.json"
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T13:49:37.182Z",
+  "endedAt": "2026-06-23T13:51:22.277Z"
+}

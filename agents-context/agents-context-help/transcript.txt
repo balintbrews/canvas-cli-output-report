@@ -1,0 +1,11 @@
+$ canvas agents-context --help
+Usage: canvas agents-context [options]
+
+pull context for local AI agents from the Drupal site
+
+Options:
+  --client-id <id>          Client ID
+  --client-secret <secret>  Client Secret
+  --site-url <url>          Site URL
+  --scope <scope>           Scope
+  -h, --help                display help for command

@@ -1,0 +1,71 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "component-push-no-manifest-artifacts",
+    "title": "Component push with no component dependencies",
+    "outputPath": "A component push succeeds, but the generated dependency map has no third-party or local dependencies to upload."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/component-push-no-manifest-artifacts/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed components",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed assets",
+      "found": true
+    },
+    {
+      "checkpoint": "Global CSS (Tailwind CSS build)",
+      "found": true
+    },
+    {
+      "checkpoint": "Push completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/component-push-no-manifest-artifacts",
+    "transcript": "artifacts/cli-output/push/component-push-no-manifest-artifacts/transcript.txt",
+    "screen": "artifacts/cli-output/push/component-push-no-manifest-artifacts/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/component-push-no-manifest-artifacts/run.termctrl",
+    "metadata": "artifacts/cli-output/push/component-push-no-manifest-artifacts/scenario.json",
+    "resetLog": "artifacts/cli-output/push/component-push-no-manifest-artifacts/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T13:43:46.498Z",
+  "endedAt": "2026-06-23T13:45:40.199Z"
+}

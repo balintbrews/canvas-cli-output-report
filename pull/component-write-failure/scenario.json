@@ -1,0 +1,91 @@
+{
+  "command": "pull",
+  "scenario": {
+    "slug": "component-write-failure",
+    "title": "Component write failure",
+    "outputPath": "A local component metadata file is read-only, so one component update fails while the pull continues and reports a failed result."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "example",
+    "command": [
+      "ddev",
+      "si"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas pull --yes --no-pages --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js pull --yes --no-pages --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/pull/component-write-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas pull",
+      "found": true
+    },
+    {
+      "checkpoint": "Fetched remote data",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled components",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled assets",
+      "found": true
+    },
+    {
+      "checkpoint": "card",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "EACCES",
+      "found": true
+    },
+    {
+      "checkpoint": "Pull incomplete",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/pull/component-write-failure",
+    "transcript": "artifacts/cli-output/pull/component-write-failure/transcript.txt",
+    "screen": "artifacts/cli-output/pull/component-write-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/pull/component-write-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/pull/component-write-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/pull/component-write-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [
+      "artifacts/cli-output/pull/component-write-failure/pre-run/make-card-metadata-read-only/pre-run.log"
+    ],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [
+    {
+      "slug": "make-card-metadata-read-only",
+      "title": "Make card metadata read-only",
+      "visibleCommand": "bash -lc chmod 400 src/components/card/component.yml",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [],
+      "workspace": "artifacts/cli-output/pull/component-write-failure/workspace",
+      "log": "artifacts/cli-output/pull/component-write-failure/pre-run/make-card-metadata-read-only/pre-run.log"
+    }
+  ],
+  "startedAt": "2026-06-24T10:13:24.673Z",
+  "endedAt": "2026-06-24T10:15:20.948Z"
+}

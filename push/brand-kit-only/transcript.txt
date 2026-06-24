@@ -1,0 +1,16 @@
+$ canvas push --yes --include-brand-kit --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  push
+│
+●  No components, pages, content templates, or global regions found; syncing brand kit fonts from canvas.brand-kit.json.
+│
+●  No components found. Skipping component and global CSS push.
+│
+│  Plan
+│  brand kit: 1 font variant create
+│
+◇  Pushed brand kit
+│
+│  Created: Geist Fixture 100 900 normal
+│
+└  ✓ Push completed

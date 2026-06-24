@@ -1,0 +1,63 @@
+{
+  "command": "auth",
+  "scenario": {
+    "slug": "login-discovery-failure",
+    "title": "Login discovery failure",
+    "outputPath": "An unreachable site URL fails OAuth discovery and reports network guidance."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas login --site-url http://127.0.0.1:9",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js login --site-url http://127.0.0.1:9",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/auth/login-discovery-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas login",
+      "found": true
+    },
+    {
+      "checkpoint": "Discovery failed",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "Could not reach http://127.0.0.1:9.",
+      "found": true
+    },
+    {
+      "checkpoint": "Check your site URL and network connection.",
+      "found": true
+    },
+    {
+      "checkpoint": "Login failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/auth/login-discovery-failure",
+    "transcript": "artifacts/cli-output/auth/login-discovery-failure/transcript.txt",
+    "screen": "artifacts/cli-output/auth/login-discovery-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/auth/login-discovery-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/auth/login-discovery-failure/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:21.491Z",
+  "endedAt": "2026-06-24T08:07:23.616Z"
+}

@@ -1,0 +1,59 @@
+{
+  "command": "auth",
+  "scenario": {
+    "slug": "login-help",
+    "title": "Login command help",
+    "outputPath": "The login subcommand prints its usage, description, and OAuth options."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas login --help",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js login --help",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/auth/login-help/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Usage: canvas login [options]",
+      "found": true
+    },
+    {
+      "checkpoint": "log in to a Canvas site via browser",
+      "found": true
+    },
+    {
+      "checkpoint": "--site-url <url>",
+      "found": true
+    },
+    {
+      "checkpoint": "--port <number>",
+      "found": true
+    },
+    {
+      "checkpoint": "--client-id <id>",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/auth/login-help",
+    "transcript": "artifacts/cli-output/auth/login-help/transcript.txt",
+    "screen": "artifacts/cli-output/auth/login-help/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/auth/login-help/run.termctrl",
+    "metadata": "artifacts/cli-output/auth/login-help/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:19.169Z",
+  "endedAt": "2026-06-24T08:07:21.491Z"
+}

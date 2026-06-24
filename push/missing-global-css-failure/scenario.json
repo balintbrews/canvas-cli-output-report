@@ -1,0 +1,71 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "missing-global-css-failure",
+    "title": "Missing Tailwind CSS failure",
+    "outputPath": "Failure when components exist but the configured Tailwind CSS source file is missing."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-content-templates",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-content-templates",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/missing-global-css-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed assets",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "Tailwind CSS",
+      "found": true
+    },
+    {
+      "checkpoint": "Missing local Tailwind CSS file",
+      "found": true
+    },
+    {
+      "checkpoint": "Push failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/missing-global-css-failure",
+    "transcript": "artifacts/cli-output/push/missing-global-css-failure/transcript.txt",
+    "screen": "artifacts/cli-output/push/missing-global-css-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/missing-global-css-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/push/missing-global-css-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/push/missing-global-css-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T21:24:02.054Z",
+  "endedAt": "2026-06-23T21:25:57.487Z"
+}

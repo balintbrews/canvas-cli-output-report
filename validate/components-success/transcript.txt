@@ -1,0 +1,9 @@
+$ canvas validate
+
+┌   Drupal Canvas  validate
+│
+◇  Validated components
+│
+│  Valid: button, card
+│
+└  Validation completed

@@ -1,0 +1,9 @@
+$ canvas scaffold --help
+Usage: canvas scaffold [options]
+
+create a new code component scaffold for Drupal Canvas
+
+Options:
+  -n, --name <n>         Component name (used for directory and metadata)
+  -d, --dir <directory>  Component directory to create component in
+  -h, --help             display help for command

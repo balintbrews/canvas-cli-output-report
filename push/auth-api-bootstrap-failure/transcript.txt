@@ -1,0 +1,11 @@
+$ CANVAS_CLIENT_ID=canvas-output-invalid-client canvas push --yes --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+●  No components found. Skipping component and global CSS push.
+│
+│  Failed
+│    ✗ Authentication failed
+│      Authentication Error: Client authentication failed
+│
+└  ✗ Push failed

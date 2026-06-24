@@ -1,0 +1,16 @@
+$ canvas build --yes --dir app/widgets --alias-base-dir app --output-dir custom-dist
+
+┌   Drupal Canvas  build
+│
+◇  Discovered components
+│
+◇  Built components
+│
+│  Succeeded: banner, cta
+│
+│  Built assets
+│  Tailwind CSS
+│
+●  Generated canvas-manifest.json — 0 vendor packages, 2 local imports
+│
+└  Build completed

@@ -1,0 +1,30 @@
+$ canvas pull --yes --skip-overwrite
+
+┌   Drupal Canvas  pull
+│
+◇  Fetched remote data
+│
+│  Plan
+│  Components: 12 pull (12 existing)
+│  Assets: global CSS pull
+│  Pages: 7 pull (7 existing)
+│  Global regions: 2 pull (2 existing)
+│
+◇  Pulled components
+│
+│  Skipped (already exists): card, footer, grid, header, heading, hero, image-feature, logo, navigation, paragraph, pric
+ing-table, section
+│
+◇  Pulled assets
+│
+│  Skipped (already exists): global.css
+│
+◇  Pulled pages
+│
+│  Skipped (already exists): About, Blog, Careers, Home, Login, Register, Services
+│
+◇  Pulled global regions
+│
+│  Skipped (already exists): footer, header
+│
+└  Pull completed

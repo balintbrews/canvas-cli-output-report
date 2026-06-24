@@ -1,0 +1,14 @@
+$ canvas pull --yes --no-pages --no-regions
+
+┌   Drupal Canvas  pull
+│
+◇  Fetched remote data
+│
+│  Plan
+│  Content templates: 1 pull (1 new)
+│
+◇  Pulled content templates
+│
+│  Succeeded: Article content items — Full content view
+│
+└  Pull completed

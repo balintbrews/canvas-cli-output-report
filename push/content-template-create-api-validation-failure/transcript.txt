@@ -1,0 +1,24 @@
+$ canvas push --yes --no-pages --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 1 create
+│  Content templates: 1 create
+│
+◇  Pushed components
+│
+│  Created: button
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+▲  Pushed content templates
+│
+│  Failed
+│    ✗ Article full (node.article.full.json)
+│      Body does not match schema for content-type "application/json" for Request [post /canvas/api/v0/config/content_te
+mplate]. [Keyword validation failed: Data has additional properties (label) which are not allowed in ]
+│
+└  ✗ Push incomplete

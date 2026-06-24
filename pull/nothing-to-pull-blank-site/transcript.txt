@@ -1,0 +1,7 @@
+$ canvas pull --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  pull
+│
+◇  Nothing to pull
+│
+└  Nothing to pull

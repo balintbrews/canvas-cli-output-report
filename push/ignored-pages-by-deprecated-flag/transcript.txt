@@ -1,0 +1,12 @@
+$ canvas push --yes --include-pages=false
+
+┌   Drupal Canvas  push
+│
+▲  --include-pages=false is deprecated and will be removed in a future release. Use --no-pages to exclude pages.
+│
+●  Local pages were found but excluded by deprecated --include-pages=false. Remove that flag, or use --no-pages when you
+ want to exclude them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

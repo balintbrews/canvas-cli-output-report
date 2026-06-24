@@ -1,0 +1,10 @@
+$ canvas push --yes
+
+┌   Drupal Canvas  push
+│
+●  Local content templates were found but excluded by "sync.contentTemplates": false in canvas.config.json. Set it to tr
+ue to push them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

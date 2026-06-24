@@ -1,0 +1,109 @@
+ You are about to:
+ * DROP all tables in your 'db' database.
+
+ // Do you want to continue?: yes.                                              
+
+ [notice] Starting Drupal installation. This takes a while.
+ [notice] Performed install task: install_select_language
+ [notice] Performed install task: install_select_profile
+ [notice] Performed install task: install_load_profile
+ [notice] Performed install task: install_verify_requirements
+ [notice] Performed install task: install_verify_database_ready
+ [notice] Performed install task: install_base_system
+ [notice] Performed install task: install_bootstrap_full
+ [notice] Performed install task: install_profile_modules
+ [notice] Performed install task: install_profile_themes
+ [notice] Performed install task: install_install_profile
+ [notice] Performed install task: install_configure_form
+ [notice] Performed install task: install_finished
+ [success] Installation complete. (Admin)
+
+ // Do you want to update interval key in automated_cron.settings config?: yes. 
+
+The following module(s) will be installed: canvas, canvas_dev_mode, canvas_ai, ai_provider_openai, ai_agents_test, default_content, jsonapi, jsonapi_menu_items, admin_toolbar, media_library, media, ai_agents, ai, key, modeler_api, serialization, jsonapi_resources
+
+ // Do you want to continue?: yes.                                              
+
+ [warning] Schema errors for views.view.ai_agents_test_group_result with the following errors: views.view.ai_agents_test_group_result:display.default.display_options.fields.created.settings.time_diff.description missing schema. These errors mean there is configuration that does not comply with its schema. This is not a fatal error, but it is recommended to fix these issues. For more information on configuration schemas, check out <a href="https://www.drupal.org/docs/drupal-apis/configuration-api/configuration-schemametadata">the documentation</a>.
+ [warning] Schema errors for views.view.ai_agents_test_result with the following errors: views.view.ai_agents_test_result:display.default.display_options.fields.created.settings.time_diff.description missing schema. These errors mean there is configuration that does not comply with its schema. This is not a fatal error, but it is recommended to fix these issues. For more information on configuration schemas, check out <a href="https://www.drupal.org/docs/drupal-apis/configuration-api/configuration-schemametadata">the documentation</a>.
+ [success] Module canvas has been installed. (Permissions - Configure)
+ [success] Module canvas_dev_mode has been installed.
+ [success] Module canvas_ai has been installed. (Permissions)
+ [success] Module ai_provider_openai has been installed. (Configure)
+ [success] Module ai_agents_test has been installed. (Permissions)
+ [success] Module default_content has been installed.
+ [success] Module jsonapi has been installed. (Configure)
+ [success] Module jsonapi_menu_items has been installed.
+ [success] Module admin_toolbar has been installed. (Configure)
+ [success] Module media_library has been installed. (Configure)
+ [success] Module media has been installed. (Permissions - Configure)
+ [success] Module ai_agents has been installed. (Permissions)
+ [success] Module ai has been installed. (Permissions - Configure)
+ [success] Module key has been installed. (Permissions - Configure)
+ [success] Module modeler_api has been installed. (Permissions - Configure)
+ [success] Module serialization has been installed.
+ [success] Module jsonapi_resources has been installed.
+0/8 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░]
+Applying recipe
+
+2/8 [▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░]
+Applied Image media type recipe.
+
+3/8 [▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░]
+Installed Consumers module.
+
+4/8 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░]
+Installed Simple OAuth & OpenID Connect module.
+
+5/8 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░]
+Installed Drupal Canvas OAuth module.
+
+6/8 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░]
+Installed configuration for Canvas Dev OAuth recipe.
+
+7/8 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░]
+Created content for Canvas Dev OAuth recipe.
+
+
+8/8 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓]
+Applied Canvas Dev OAuth recipe.
+ [OK] Canvas Dev OAuth applied successfully                                     
+
+0/4 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░]
+Applying recipe
+
+1/4 [▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░]
+Installed Stark theme.
+
+2/4 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░]
+Installed configuration for Canvas Dev Humanify recipe.
+
+3/4 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░]
+Created content for Canvas Dev Humanify recipe.
+
+4/4 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓]
+Applied Canvas Dev Humanify recipe.
+
+ [OK] Canvas Dev Humanify applied successfully                                  
+
+ [notice] Keys successfully generated at /var/www/html/web/sites/default/files.
+
+ // Do you want to update api_key key in ai_provider_openai.settings config?:   
+ // yes.                                                                        
+
+
+ // default_providers.chat key does not exist in ai.settings config. Do you want
+ // to create a new config key?: yes.                                           
+
+
+ // default_providers.chat_with_complex_json key does not exist in ai.settings  
+ // config. Do you want to create a new config key?: yes.                       
+
+
+ // default_providers.chat_with_structured_response key does not exist in       
+ // ai.settings config. Do you want to create a new config key?: yes.           
+
+
+ // default_providers.chat_with_tools key does not exist in ai.settings config. 
+ // Do you want to create a new config key?: yes.                               
+

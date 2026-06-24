@@ -1,0 +1,13 @@
+$ canvas scaffold --name promo-banner --dir app/widgets
+
+┌   Drupal Canvas  scaffold
+│
+◇  Created component
+│
+│  Created: promo-banner
+│  Directory: app/widgets/promo-banner
+│  Component metadata: app/widgets/promo-banner/component.yml
+│  Source file: app/widgets/promo-banner/index.jsx
+│  CSS file: app/widgets/promo-banner/index.css
+│
+└  Scaffold completed

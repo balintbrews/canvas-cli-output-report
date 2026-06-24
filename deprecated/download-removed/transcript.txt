@@ -1,0 +1,7 @@
+$ canvas download
+
+┌   Drupal Canvas  download
+│
+▲  The `canvas download` command has been removed. Use `canvas pull` instead.
+│
+└  Command removed

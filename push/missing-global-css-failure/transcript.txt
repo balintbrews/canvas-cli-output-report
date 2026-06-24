@@ -1,0 +1,16 @@
+$ canvas push --yes --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 2 create
+│  Global regions: 2 delete
+│
+▲  Pushed assets
+│
+│  Failed
+│    ✗ Tailwind CSS
+│      Missing local Tailwind CSS file at src/global.css. Create this file, or set "globalCssPath" in canvas.config.json
+ to an existing CSS file.
+│
+└  ✗ Push failed

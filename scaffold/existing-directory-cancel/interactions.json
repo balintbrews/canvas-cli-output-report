@@ -1,0 +1,10 @@
+[
+  {
+    "waitFor": "directory is not empty",
+    "mark": "overwrite-prompt",
+    "send": [
+      "text:n",
+      "enter"
+    ]
+  }
+]

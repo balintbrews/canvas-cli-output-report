@@ -1,0 +1,63 @@
+{
+  "command": "scaffold",
+  "scenario": {
+    "slug": "prompted-name-success",
+    "title": "Prompted component name scaffold success",
+    "outputPath": "When --name is omitted, the name prompt accepts typed terminal input and scaffolds the component."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas scaffold",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js scaffold",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/scaffold/prompted-name-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas scaffold",
+      "found": true
+    },
+    {
+      "checkpoint": "Enter the component name",
+      "found": true
+    },
+    {
+      "checkpoint": "Created component",
+      "found": true
+    },
+    {
+      "checkpoint": "Created: prompt-card",
+      "found": true
+    },
+    {
+      "checkpoint": "Directory: src/components/prompt-card",
+      "found": true
+    },
+    {
+      "checkpoint": "Scaffold completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/scaffold/prompted-name-success",
+    "transcript": "artifacts/cli-output/scaffold/prompted-name-success/transcript.txt",
+    "screen": "artifacts/cli-output/scaffold/prompted-name-success/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/scaffold/prompted-name-success/run.termctrl",
+    "metadata": "artifacts/cli-output/scaffold/prompted-name-success/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": "artifacts/cli-output/scaffold/prompted-name-success/interactions.json"
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:25.475Z",
+  "endedAt": "2026-06-24T08:07:27.564Z"
+}

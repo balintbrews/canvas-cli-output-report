@@ -1,0 +1,22 @@
+$ canvas push --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  push 
+│
+│  Plan
+│  Components: 2 create
+[?25l│
+◒  Pushing components[999D[J◐  Pushing components[999D[J◓  Pushing components[999D[J◑  Pushing components[999D[J◒  Pushing components[999D[J◐  Checking component operations[999D[J◓  Pushing components[999D[J◑  Pushing components[999D[J◒  Pushing components.[999D[J◐  Pushing components.[999D[J◓  Pushing components.[999D[J◇  Pushed components
+[?25h│
+│  Created: button, card
+[?25l│
+◒  Pushing dependencies[999D[J◐  Pushing dependencies[999D[J◓  Pushing dependencies[999D[J◑  Pushing dependencies[999D[J◇  Pushed dependencies
+[?25h│
+│  Local: @/components/card/hero.webp, @/lib/banner.jpg, @/lib/format
+│  Third-party: lodash-es
+[?25l│
+◒  Pushing assets[999D[J◇  Pushed assets
+[?25h│
+│  Global CSS (Tailwind CSS build)
+│
+└  ✓ Push completed
+

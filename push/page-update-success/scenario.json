@@ -1,0 +1,110 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "page-update-success",
+    "title": "Page update success",
+    "outputPath": "A local page UUID matches an existing remote page, so the push updates it."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/page-update-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "No components found. Skipping component and global CSS push.",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Page",
+      "found": true
+    },
+    {
+      "checkpoint": "Update",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed pages",
+      "found": true
+    },
+    {
+      "checkpoint": "Landing page",
+      "found": true
+    },
+    {
+      "checkpoint": "Updated",
+      "found": true
+    },
+    {
+      "checkpoint": "Push completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/page-update-success",
+    "transcript": "artifacts/cli-output/push/page-update-success/transcript.txt",
+    "screen": "artifacts/cli-output/push/page-update-success/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/page-update-success/run.termctrl",
+    "metadata": "artifacts/cli-output/push/page-update-success/scenario.json",
+    "resetLog": "artifacts/cli-output/push/page-update-success/reset.log",
+    "setupLogs": [
+      "artifacts/cli-output/push/page-update-success/setup/seed-page/setup.log"
+    ],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [
+    {
+      "command": "push",
+      "slug": "seed-page",
+      "title": "Seed remote page",
+      "visibleCommand": "canvas push --yes --no-content-templates --no-regions",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [
+        {
+          "checkpoint": "Pushed pages",
+          "found": true
+        },
+        {
+          "checkpoint": "Created",
+          "found": true
+        },
+        {
+          "checkpoint": "Push completed",
+          "found": true
+        }
+      ],
+      "workspace": "artifacts/cli-output/push/page-update-success/setup/seed-page/workspace",
+      "log": "artifacts/cli-output/push/page-update-success/setup/seed-page/setup.log"
+    }
+  ],
+  "preRun": [],
+  "startedAt": "2026-06-23T12:56:33.135Z",
+  "endedAt": "2026-06-23T12:58:30.547Z"
+}

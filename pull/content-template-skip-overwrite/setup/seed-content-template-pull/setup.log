@@ -1,0 +1,15 @@
+$ canvas pull --yes --no-pages --no-regions
+
+┌   Drupal Canvas  pull 
+[?25l│
+◒  Fetching remote data[999D[J◐  Fetching remote data[999D[J◓  Fetching remote data[999D[J◑  Fetching remote data[999D[J◒  Fetching remote data[999D[J◐  Fetching remote data[999D[J◇  Fetched remote data
+[?25h│
+│  Plan
+│  Content templates: 1 pull (1 new)
+[?25l│
+[999D[J◒  Pulling content templates[999D[J◇  Pulled content templates
+[?25h│
+│  Succeeded: Article content items — Full content view
+│
+└  Pull completed
+

@@ -1,0 +1,15 @@
+$ CANVAS_INCLUDE_PAGES=false canvas push --yes
+│
+▲  CANVAS_INCLUDE_PAGES is deprecated. Set "sync.pages" in canvas.config.json instead.
+│
+●  Add "sync.pages": false to canvas.config.json to persist this setting.
+
+
+┌   Drupal Canvas  push
+│
+●  Local pages were found but excluded by deprecated CANVAS_INCLUDE_PAGES=false. Remove that environment variable, or se
+t "sync.pages" to true in canvas.config.json to push them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

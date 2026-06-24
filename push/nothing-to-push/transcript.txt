@@ -1,0 +1,7 @@
+$ canvas push --yes
+
+┌   Drupal Canvas  push
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

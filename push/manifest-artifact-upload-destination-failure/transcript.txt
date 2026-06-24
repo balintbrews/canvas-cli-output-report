@@ -1,0 +1,24 @@
+$ canvas push --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 2 create
+│
+◇  Pushed components
+│
+│  Created: button, card
+│
+▲  Pushed dependencies
+│
+│  Failed
+│    ✗ lodash-es
+│      Destination file path is not writable
+│    ✗ @/components/card/hero.webp
+│      Destination file path is not writable
+│    ✗ @/lib/banner.jpg
+│      Destination file path is not writable
+│    ✗ @/lib/format
+│      Destination file path is not writable
+│
+└  ✗ Push incomplete

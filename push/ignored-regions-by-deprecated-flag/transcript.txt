@@ -1,0 +1,13 @@
+$ canvas push --yes --include-regions=false
+
+┌   Drupal Canvas  push
+│
+▲  --include-regions=false is deprecated and will be removed in a future release. Use --no-regions to exclude global reg
+ions.
+│
+●  Local global regions were found but excluded by deprecated --include-regions=false. Remove that flag, or use --no-reg
+ions when you want to exclude them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

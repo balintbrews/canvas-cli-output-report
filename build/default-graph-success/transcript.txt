@@ -1,0 +1,16 @@
+$ canvas build --yes
+
+┌   Drupal Canvas  build
+│
+◇  Discovered components
+│
+◇  Built components
+│
+│  Succeeded: button, card
+│
+│  Built assets
+│  Tailwind CSS
+│
+●  Generated canvas-manifest.json — 1 vendor package, 3 local imports
+│
+└  Build completed

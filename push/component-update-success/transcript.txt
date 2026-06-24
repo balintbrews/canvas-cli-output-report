@@ -1,0 +1,21 @@
+$ canvas push --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 2 update
+│
+◇  Pushed components
+│
+│  Updated: button, card
+│
+◇  Pushed dependencies
+│
+│  Local: @/components/card/hero.webp, @/lib/banner.jpg, @/lib/format
+│  Third-party: lodash-es
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+└  ✓ Push completed

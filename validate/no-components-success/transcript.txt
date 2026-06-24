@@ -1,0 +1,7 @@
+$ canvas validate
+
+┌   Drupal Canvas  validate
+│
+◇  Validated components
+│
+└  Validation completed

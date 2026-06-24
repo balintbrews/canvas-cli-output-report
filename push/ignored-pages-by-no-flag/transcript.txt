@@ -1,0 +1,9 @@
+$ canvas push --yes --no-pages
+
+┌   Drupal Canvas  push
+│
+●  Local pages were found but excluded by --no-pages. Remove that flag to push them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

@@ -1,0 +1,18 @@
+$ canvas push --yes --no-pages --no-regions
+
+┌   Drupal Canvas  push
+│
+●  No components found. Skipping component and global CSS push.
+│
+│  Plan
+│  Content templates: 1 create
+│
+▲  Pushed content templates
+│
+│  Failed
+│    ✗ node.article.full.json
+│      must have required property 'label'
+│      elements.hero.type:
+│      Unknown component "js.hero". Make sure it is present in the component directory.
+│
+└  ✗ Push failed

@@ -1,0 +1,7 @@
+$ canvas upload
+
+┌   Drupal Canvas  upload
+│
+▲  The `canvas upload` command has been removed. Use `canvas push` instead.
+│
+└  Command removed

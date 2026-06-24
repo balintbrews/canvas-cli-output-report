@@ -1,0 +1,1 @@
+$ bash -lc chmod 400 src/global.css

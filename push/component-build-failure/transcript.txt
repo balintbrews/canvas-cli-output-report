@@ -1,0 +1,40 @@
+$ canvas push --yes --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 6 create
+│  Global regions: 2 delete
+│
+▲  Build failed
+│
+│  Failed
+│    ✗ src/components/component-helper-import-example/index.tsx
+│      Line 1, Column 1: Importing "@/components/pricing-card/helpers" from a component directory is not supported. Use
+"@/" alias to import other components or helpers/utilities from shared locations outside component directories. (drupal-
+canvas/component-imports)
+│    ✗ src/components/css-import-example/index.tsx
+│      Line 1, Column 1: CSS side-effect imports are not supported in components. Remove "swiper/css" and use the compon
+ent's CSS file instead. (drupal-canvas/component-imports)
+│
+│      Line 2, Column 1: CSS side-effect imports are not supported in components. Remove "@/lib/styles/carousel.css" and
+ use the component's CSS file instead. (drupal-canvas/component-imports)
+│    ✗ src/components/flat-helper-import-example.tsx
+│      Line 1, Column 1: Importing "@/components/heading-utils" from a component directory is not supported. Use "@/" al
+ias to import other components or helpers/utilities from shared locations outside component directories. (drupal-canvas/
+component-imports)
+│    ✗ src/components/font-import-example/index.tsx
+│      Line 1, Column 1: Importing font packages ("@fontsource/inter") is not supported in components. (drupal-canvas/co
+mponent-imports)
+│    ✗ src/components/marketing/heading/component.yml
+│      Line 1, Column 1: Component directories must be direct children of configured componentDir "src/components". Foun
+d "heading" inside "src/components/marketing". (drupal-canvas/component-no-hierarchy)
+│    ✗ src/components/relative-module-import-example/index.tsx
+│      Line 1, Column 1: Relative JavaScript and TypeScript module imports are not supported. Use '@/...' alias instead
+of './formatDate' to import other components or helpers/utilities from shared locations outside component directories. (
+drupal-canvas/component-imports)
+│
+│  Warnings
+│    ! Missing JavaScript entry file for component.yml. (src/components/pricing-card/component.yml)
+│
+└  ✗ Push failed

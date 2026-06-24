@@ -1,0 +1,101 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "content-template-update-success",
+    "title": "Content template update success",
+    "outputPath": "A local content template id matches an existing remote template, so the push updates it."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/content-template-update-success/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Article full",
+      "found": true
+    },
+    {
+      "checkpoint": "Content template",
+      "found": true
+    },
+    {
+      "checkpoint": "Update",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed components",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed content templates",
+      "found": true
+    },
+    {
+      "checkpoint": "Article full",
+      "found": true
+    },
+    {
+      "checkpoint": "Updated",
+      "found": true
+    },
+    {
+      "checkpoint": "Push completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/content-template-update-success",
+    "transcript": "artifacts/cli-output/push/content-template-update-success/transcript.txt",
+    "screen": "artifacts/cli-output/push/content-template-update-success/screen.png",
+    "video": "artifacts/cli-output/push/content-template-update-success/run.mp4",
+    "recording": "artifacts/cli-output/push/content-template-update-success/run.termctrl",
+    "metadata": "artifacts/cli-output/push/content-template-update-success/scenario.json",
+    "resetLog": "artifacts/cli-output/push/content-template-update-success/reset.log",
+    "setupLogs": [
+      "artifacts/cli-output/push/content-template-update-success/setup/seed-content-template/setup.log"
+    ],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [
+    {
+      "command": "push",
+      "slug": "seed-content-template",
+      "title": "Seed remote content template",
+      "visibleCommand": "ddev drush ev \\Drupal\\canvas\\Entity\\ContentTemplate::create(['id' => 'node.article.full', 'content_entity_type_id' => 'node', 'content_entity_type_bundle' => 'article', 'content_entity_type_view_mode' => 'full', 'component_tree' => [], 'status' => FALSE])->save();",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [],
+      "workspace": "artifacts/cli-output/push/content-template-update-success/setup/seed-content-template/workspace",
+      "log": "artifacts/cli-output/push/content-template-update-success/setup/seed-content-template/setup.log"
+    }
+  ],
+  "preRun": [],
+  "startedAt": "2026-06-23T19:55:23.405Z",
+  "endedAt": "2026-06-23T19:57:33.999Z"
+}

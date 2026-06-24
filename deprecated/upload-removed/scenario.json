@@ -1,0 +1,47 @@
+{
+  "command": "deprecated",
+  "scenario": {
+    "slug": "upload-removed",
+    "title": "Removed upload command",
+    "outputPath": "The hidden upload command exits nonzero and points users to canvas push."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas upload",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js upload",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/deprecated/upload-removed/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "The `canvas upload` command has been removed.",
+      "found": true
+    },
+    {
+      "checkpoint": "Use `canvas push` instead.",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/deprecated/upload-removed",
+    "transcript": "artifacts/cli-output/deprecated/upload-removed/transcript.txt",
+    "screen": "artifacts/cli-output/deprecated/upload-removed/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/deprecated/upload-removed/run.termctrl",
+    "metadata": "artifacts/cli-output/deprecated/upload-removed/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:22.389Z",
+  "endedAt": "2026-06-24T08:07:24.497Z"
+}

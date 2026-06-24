@@ -1,0 +1,106 @@
+{
+  "command": "pull",
+  "scenario": {
+    "slug": "content-template-skip-overwrite",
+    "title": "Content template skip overwrite",
+    "outputPath": "A setup pull seeds a content template file; --skip-overwrite then preserves the existing local template."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas pull --yes --skip-overwrite --no-pages --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js pull --yes --skip-overwrite --no-pages --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/pull/content-template-skip-overwrite/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas pull",
+      "found": true
+    },
+    {
+      "checkpoint": "Fetched remote data",
+      "found": true
+    },
+    {
+      "checkpoint": "Content templates: 1 pull (1 existing)",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled content templates",
+      "found": true
+    },
+    {
+      "checkpoint": "Skipped",
+      "found": true
+    },
+    {
+      "checkpoint": "Pull completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/pull/content-template-skip-overwrite",
+    "transcript": "artifacts/cli-output/pull/content-template-skip-overwrite/transcript.txt",
+    "screen": "artifacts/cli-output/pull/content-template-skip-overwrite/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/pull/content-template-skip-overwrite/run.termctrl",
+    "metadata": "artifacts/cli-output/pull/content-template-skip-overwrite/scenario.json",
+    "resetLog": "artifacts/cli-output/pull/content-template-skip-overwrite/reset.log",
+    "setupLogs": [
+      "artifacts/cli-output/pull/content-template-skip-overwrite/setup/seed-content-template/setup.log",
+      "artifacts/cli-output/pull/content-template-skip-overwrite/setup/seed-content-template-pull/setup.log"
+    ],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [
+    {
+      "command": "pull",
+      "slug": "seed-content-template",
+      "title": "Seed remote content template",
+      "visibleCommand": "ddev drush ev \\Drupal\\canvas\\Entity\\ContentTemplate::create(['id' => 'node.article.full', 'content_entity_type_id' => 'node', 'content_entity_type_bundle' => 'article', 'content_entity_type_view_mode' => 'full', 'component_tree' => [], 'status' => FALSE])->save();",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [],
+      "workspace": "artifacts/cli-output/pull/content-template-skip-overwrite/setup/seed-content-template/workspace",
+      "log": "artifacts/cli-output/pull/content-template-skip-overwrite/setup/seed-content-template/setup.log"
+    },
+    {
+      "command": "pull",
+      "slug": "seed-content-template-pull",
+      "title": "Seed local content template file",
+      "visibleCommand": "canvas pull --yes --no-pages --no-regions",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [
+        {
+          "checkpoint": "Pulled content templates",
+          "found": true
+        },
+        {
+          "checkpoint": "Pull completed",
+          "found": true
+        }
+      ],
+      "workspace": "artifacts/cli-output/pull/content-template-skip-overwrite/setup/seed-content-template-pull/workspace",
+      "log": "artifacts/cli-output/pull/content-template-skip-overwrite/setup/seed-content-template-pull/setup.log"
+    }
+  ],
+  "preRun": [],
+  "startedAt": "2026-06-24T09:57:11.603Z",
+  "endedAt": "2026-06-24T09:58:59.107Z"
+}

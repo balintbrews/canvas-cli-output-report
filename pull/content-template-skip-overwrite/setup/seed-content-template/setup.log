@@ -1,0 +1,1 @@
+$ ddev drush ev \Drupal\canvas\Entity\ContentTemplate::create(['id' => 'node.article.full', 'content_entity_type_id' => 'node', 'content_entity_type_bundle' => 'article', 'content_entity_type_view_mode' => 'full', 'component_tree' => [], 'status' => FALSE])->save();

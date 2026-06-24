@@ -1,0 +1,17 @@
+$ canvas validate
+
+┌   Drupal Canvas  validate
+│
+◇  Validated components
+│
+◇  Validated content templates
+│
+│  Components
+│  Valid: button, card
+│
+│  Content templates
+│  Failed
+│    ✗ missing-label.json
+│      must have required property 'label'
+│
+└  Validation failed

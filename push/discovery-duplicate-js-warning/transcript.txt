@@ -1,0 +1,31 @@
+$ canvas push --yes --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 2 create
+│  Global regions: 2 delete
+│
+◇  Pushed components
+│
+│  Created: button, card
+│
+│  Warnings
+│    ! Multiple JavaScript entry files found for component.yml. Using index.tsx by extension precedence. (/Users/balint/
+Projects/canvas-cli-output-verifier/artifacts/cli-output/push/discovery-duplicate-js-warning/workspace/src/components/bu
+tton/component.yml)
+│
+◇  Pushed dependencies
+│
+│  Local: @/components/card/hero.webp, @/lib/banner.jpg, @/lib/format
+│  Third-party: lodash-es
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+◇  Pushed global regions
+│
+│  Deleted: footer, header
+│
+└  ✓ Push completed

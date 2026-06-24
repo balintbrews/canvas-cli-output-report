@@ -1,0 +1,79 @@
+{
+  "command": "pull",
+  "scenario": {
+    "slug": "deprecated-include-true-warnings",
+    "title": "Deprecated include=true warnings",
+    "outputPath": "Deprecated --include-pages, --include-content-templates, and --include-regions flags emit warnings before a Stark pull includes global regions."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas pull --yes --include-pages --include-content-templates --include-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js pull --yes --include-pages --include-content-templates --include-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/pull/deprecated-include-true-warnings/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas pull",
+      "found": true
+    },
+    {
+      "checkpoint": "--include-pages is deprecated because pages are included by default. Remove this flag.",
+      "found": true
+    },
+    {
+      "checkpoint": "--include-content-templates is deprecated because content templates are included by default. Remove this flag.",
+      "found": true
+    },
+    {
+      "checkpoint": "--include-regions is deprecated because global regions are included by default. Remove this flag.",
+      "found": true
+    },
+    {
+      "checkpoint": "Fetched remote data",
+      "found": true
+    },
+    {
+      "checkpoint": "Global regions: 2 pull (2 new)",
+      "found": true
+    },
+    {
+      "checkpoint": "Pulled global regions",
+      "found": true
+    },
+    {
+      "checkpoint": "Pull completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/pull/deprecated-include-true-warnings",
+    "transcript": "artifacts/cli-output/pull/deprecated-include-true-warnings/transcript.txt",
+    "screen": "artifacts/cli-output/pull/deprecated-include-true-warnings/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/pull/deprecated-include-true-warnings/run.termctrl",
+    "metadata": "artifacts/cli-output/pull/deprecated-include-true-warnings/scenario.json",
+    "resetLog": "artifacts/cli-output/pull/deprecated-include-true-warnings/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T09:44:59.910Z",
+  "endedAt": "2026-06-24T09:47:00.840Z"
+}

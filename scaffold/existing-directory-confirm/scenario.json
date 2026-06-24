@@ -1,0 +1,63 @@
+{
+  "command": "scaffold",
+  "scenario": {
+    "slug": "existing-directory-confirm",
+    "title": "Existing directory overwrite confirmation",
+    "outputPath": "An existing non-empty component directory prompts for confirmation and then writes the scaffold files."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas scaffold --name existing",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js scaffold --name existing",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/scaffold/existing-directory-confirm/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas scaffold",
+      "found": true
+    },
+    {
+      "checkpoint": "directory is not empty",
+      "found": true
+    },
+    {
+      "checkpoint": "Created component",
+      "found": true
+    },
+    {
+      "checkpoint": "Created: existing",
+      "found": true
+    },
+    {
+      "checkpoint": "Directory: src/components/existing",
+      "found": true
+    },
+    {
+      "checkpoint": "Scaffold completed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/scaffold/existing-directory-confirm",
+    "transcript": "artifacts/cli-output/scaffold/existing-directory-confirm/transcript.txt",
+    "screen": "artifacts/cli-output/scaffold/existing-directory-confirm/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/scaffold/existing-directory-confirm/run.termctrl",
+    "metadata": "artifacts/cli-output/scaffold/existing-directory-confirm/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": "artifacts/cli-output/scaffold/existing-directory-confirm/interactions.json"
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:29.318Z",
+  "endedAt": "2026-06-24T08:07:31.107Z"
+}

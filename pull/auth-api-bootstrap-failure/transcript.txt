@@ -1,0 +1,11 @@
+$ CANVAS_CLIENT_ID=canvas-output-invalid-client canvas pull --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  pull
+│
+▲  Fetch failed
+│
+│  Failed
+│    ✗ Authentication failed
+│      Authentication Error: Client authentication failed
+│
+└  Pull failed

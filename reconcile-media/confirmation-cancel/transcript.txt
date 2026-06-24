@@ -1,0 +1,9 @@
+$ canvas reconcile-media
+
+┌   Drupal Canvas  reconcile media
+│
+●  Found 1 unreconciled media item across 1 file.
+│
+◇  Upload media to http://canvas-cli-output.localhost?
+│  No
+└  Operation cancelled

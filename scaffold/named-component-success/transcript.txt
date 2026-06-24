@@ -1,0 +1,13 @@
+$ canvas scaffold --name hero-card
+
+┌   Drupal Canvas  scaffold
+│
+◇  Created component
+│
+│  Created: hero-card
+│  Directory: src/components/hero-card
+│  Component metadata: src/components/hero-card/component.yml
+│  Source file: src/components/hero-card/index.jsx
+│  CSS file: src/components/hero-card/index.css
+│
+└  Scaffold completed

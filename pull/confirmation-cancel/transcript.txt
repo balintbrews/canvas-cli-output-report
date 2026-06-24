@@ -1,0 +1,13 @@
+$ canvas pull --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  pull
+│
+◇  Fetched remote data
+│
+│  Plan
+│  Components: 12 pull (12 new)
+│  Assets: global CSS pull
+│
+◇  Pull from http://canvas-env.ddev.site?
+│  No
+└  Operation cancelled

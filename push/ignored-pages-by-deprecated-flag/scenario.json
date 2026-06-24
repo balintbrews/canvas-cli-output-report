@@ -1,0 +1,63 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "ignored-pages-by-deprecated-flag",
+    "title": "Ignored pages by deprecated --include-pages=false",
+    "outputPath": "Local pages exist, but deprecated --include-pages=false excludes them and emits a deprecation warning."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --include-pages=false",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --include-pages=false",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/ignored-pages-by-deprecated-flag/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "--include-pages=false is deprecated and will be removed in a future release. Use --no-pages to exclude pages.",
+      "found": true
+    },
+    {
+      "checkpoint": "Local pages were found but excluded by deprecated --include-pages=false.",
+      "found": true
+    },
+    {
+      "checkpoint": "Nothing to push",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/ignored-pages-by-deprecated-flag",
+    "transcript": "artifacts/cli-output/push/ignored-pages-by-deprecated-flag/transcript.txt",
+    "screen": "artifacts/cli-output/push/ignored-pages-by-deprecated-flag/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/ignored-pages-by-deprecated-flag/run.termctrl",
+    "metadata": "artifacts/cli-output/push/ignored-pages-by-deprecated-flag/scenario.json",
+    "resetLog": "artifacts/cli-output/push/ignored-pages-by-deprecated-flag/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T12:48:36.832Z",
+  "endedAt": "2026-06-23T12:50:39.591Z"
+}

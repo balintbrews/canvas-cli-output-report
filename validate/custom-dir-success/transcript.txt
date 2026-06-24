@@ -1,0 +1,9 @@
+$ canvas validate --dir app/widgets
+
+┌   Drupal Canvas  validate
+│
+◇  Validated components
+│
+│  Valid: banner, cta
+│
+└  Validation completed

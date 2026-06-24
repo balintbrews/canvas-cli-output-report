@@ -1,0 +1,92 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "global-region-preparation-file-read-failure",
+    "title": "Global region preparation file read failure",
+    "outputPath": "A global region validates, then its file becomes invalid before preparation."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-content-templates",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-content-templates",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/global-region-preparation-file-read-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "No components found. Skipping component and global CSS push.",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "header",
+      "found": true
+    },
+    {
+      "checkpoint": "Global region",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed global regions",
+      "found": true
+    },
+    {
+      "checkpoint": "Unexpected token",
+      "found": true
+    },
+    {
+      "checkpoint": "Push failed",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/global-region-preparation-file-read-failure",
+    "transcript": "artifacts/cli-output/push/global-region-preparation-file-read-failure/transcript.txt",
+    "screen": "artifacts/cli-output/push/global-region-preparation-file-read-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/global-region-preparation-file-read-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/push/global-region-preparation-file-read-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/push/global-region-preparation-file-read-failure/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [
+      "artifacts/cli-output/push/global-region-preparation-file-read-failure/pre-run/region-preparation-fifo/pre-run.log"
+    ],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [
+    {
+      "slug": "region-preparation-fifo",
+      "title": "Create volatile region FIFO",
+      "visibleCommand": "bash -lc \nmkdir -p regions\nrm -f regions/header.json\nmkfifo regions/header.json\nnohup node <<'NODE' >/tmp/canvas-region-prep-fifo.log 2>&1 &\nconst fs = require('fs');\nconst sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));\nconst target = 'regions/header.json';\nconst valid = JSON.stringify({ elements: {} }) + '\\n';\n(async () => {\n  fs.writeFileSync(target, valid);\n  await sleep(250);\n  fs.writeFileSync(target, 'not valid json\\n');\n})().catch((error) => {\n  console.error(error);\n  process.exit(1);\n});\nNODE\n",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [],
+      "workspace": "artifacts/cli-output/push/global-region-preparation-file-read-failure/workspace",
+      "log": "artifacts/cli-output/push/global-region-preparation-file-read-failure/pre-run/region-preparation-fifo/pre-run.log"
+    }
+  ],
+  "startedAt": "2026-06-23T20:21:49.669Z",
+  "endedAt": "2026-06-23T20:23:43.083Z"
+}

@@ -1,0 +1,23 @@
+$ canvas push --yes --no-pages --no-content-templates --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 1 create
+│
+◇  Pushed components
+│
+│  Created: button
+│
+◇  Global CSS push failed
+│
+│  Failed
+│    ✗ Global CSS (Tailwind CSS build)
+│      API endpoint not found: /canvas/api/v0/config/asset_library/global
+│
+│      Possible causes:
+│        • DDEV is not running (run: ddev start)
+│        • Canvas module is not enabled (run: ddev drush en canvas -y)
+│        • Site URL is incorrect
+│
+└  ✗ Push incomplete

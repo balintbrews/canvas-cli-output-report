@@ -1,0 +1,63 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "ignored-regions-by-deprecated-flag",
+    "title": "Ignored global regions by deprecated --include-regions=false",
+    "outputPath": "Local global regions exist, but deprecated --include-regions=false excludes them and emits a deprecation warning."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --include-regions=false",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --include-regions=false",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/ignored-regions-by-deprecated-flag/workspace"
+  },
+  "expectedExitCode": 0,
+  "exitCode": 0,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "--include-regions=false is deprecated",
+      "found": true
+    },
+    {
+      "checkpoint": "Local global regions were found but excluded by deprecated --include-regions=false.",
+      "found": true
+    },
+    {
+      "checkpoint": "Nothing to push",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/ignored-regions-by-deprecated-flag",
+    "transcript": "artifacts/cli-output/push/ignored-regions-by-deprecated-flag/transcript.txt",
+    "screen": "artifacts/cli-output/push/ignored-regions-by-deprecated-flag/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/ignored-regions-by-deprecated-flag/run.termctrl",
+    "metadata": "artifacts/cli-output/push/ignored-regions-by-deprecated-flag/scenario.json",
+    "resetLog": "artifacts/cli-output/push/ignored-regions-by-deprecated-flag/reset.log",
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-23T13:21:08.991Z",
+  "endedAt": "2026-06-23T13:23:02.204Z"
+}

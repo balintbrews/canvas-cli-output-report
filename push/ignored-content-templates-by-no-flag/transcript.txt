@@ -1,0 +1,9 @@
+$ canvas push --yes --no-content-templates
+
+┌   Drupal Canvas  push
+│
+●  Local content templates were found but excluded by --no-content-templates. Remove that flag to push them.
+│
+▲  No components, pages, content templates, or global regions found for the enabled sync settings.
+│
+└  Nothing to push

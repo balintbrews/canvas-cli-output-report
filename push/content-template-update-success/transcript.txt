@@ -1,0 +1,21 @@
+$ canvas push --yes --no-pages --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 1 create
+│  Content templates: 1 update
+│
+◇  Pushed components
+│
+│  Created: button
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+◇  Pushed content templates
+│
+│  Updated: Article full
+│
+└  ✓ Push completed

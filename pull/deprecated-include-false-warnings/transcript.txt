@@ -1,0 +1,28 @@
+$ canvas pull --yes --include-pages=false --include-content-templates=false --include-regions=false
+
+┌   Drupal Canvas  pull
+│
+▲  --include-pages=false is deprecated and will be removed in a future release. Use --no-pages to exclude pages.
+│
+▲  --include-content-templates=false is deprecated and will be removed in a future release. Use --no-content-templates t
+o exclude content templates.
+│
+▲  --include-regions=false is deprecated and will be removed in a future release. Use --no-regions to exclude global reg
+ions.
+│
+◇  Fetched remote data
+│
+│  Plan
+│  Components: 12 pull (12 new)
+│  Assets: global CSS pull
+│
+◇  Pulled components
+│
+│  Succeeded: card, footer, grid, header, heading, hero, image-feature, logo, navigation, paragraph, pricing-table, sect
+ion
+│
+◇  Pulled assets
+│
+│  Succeeded: global.css
+│
+└  Pull completed

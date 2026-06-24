@@ -1,0 +1,20 @@
+$ canvas pull --yes --include-pages --include-content-templates --include-regions
+
+┌   Drupal Canvas  pull
+│
+▲  --include-pages is deprecated because pages are included by default. Remove this flag.
+│
+▲  --include-content-templates is deprecated because content templates are included by default. Remove this flag.
+│
+▲  --include-regions is deprecated because global regions are included by default. Remove this flag.
+│
+◇  Fetched remote data
+│
+│  Plan
+│  Global regions: 2 pull (2 new)
+│
+◇  Pulled global regions
+│
+│  Succeeded: footer, header
+│
+└  Pull completed

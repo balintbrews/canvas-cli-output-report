@@ -1,0 +1,93 @@
+{
+  "command": "push",
+  "scenario": {
+    "slug": "global-asset-upload-missing-entity-failure",
+    "title": "Global asset upload missing entity failure",
+    "outputPath": "Component push succeeds, then Tailwind CSS upload fails because the global asset library is missing."
+  },
+  "status": "passed",
+  "reset": {
+    "mode": "blank",
+    "command": [
+      "ddev",
+      "si",
+      "--stark"
+    ]
+  },
+  "cli": {
+    "visibleCommand": "canvas push --yes --no-pages --no-content-templates --no-regions",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js push --yes --no-pages --no-content-templates --no-regions",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-env.ddev.site",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas push",
+      "found": true
+    },
+    {
+      "checkpoint": "Plan",
+      "found": true
+    },
+    {
+      "checkpoint": "Pushed components",
+      "found": true
+    },
+    {
+      "checkpoint": "Global CSS push failed",
+      "found": true
+    },
+    {
+      "checkpoint": "Global CSS (Tailwind CSS build)",
+      "found": true
+    },
+    {
+      "checkpoint": "Failed",
+      "found": true
+    },
+    {
+      "checkpoint": "API endpoint not found: /canvas/api/v0/config/asset_library/global",
+      "found": true
+    },
+    {
+      "checkpoint": "Push incomplete",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure",
+    "transcript": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/transcript.txt",
+    "screen": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/scenario.json",
+    "resetLog": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/reset.log",
+    "setupLogs": [
+      "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/setup/delete-global-asset-library/setup.log"
+    ],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [
+    {
+      "command": "push",
+      "slug": "delete-global-asset-library",
+      "title": "Delete global asset library",
+      "visibleCommand": "ddev drush ev $entity = \\Drupal::entityTypeManager()->getStorage('asset_library')->load('global'); if ($entity) { $entity->delete(); }",
+      "expectedExitCode": 0,
+      "exitCode": 0,
+      "checkpoints": [],
+      "workspace": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/setup/delete-global-asset-library/workspace",
+      "log": "artifacts/cli-output/push/global-asset-upload-missing-entity-failure/setup/delete-global-asset-library/setup.log"
+    }
+  ],
+  "preRun": [],
+  "startedAt": "2026-06-23T14:01:23.254Z",
+  "endedAt": "2026-06-23T14:02:57.726Z"
+}

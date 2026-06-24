@@ -1,0 +1,16 @@
+$ canvas scaffold
+
+┌   Drupal Canvas  scaffold
+│
+◇  Enter the component name
+│  prompt-card
+│
+◇  Created component
+│
+│  Created: prompt-card
+│  Directory: src/components/prompt-card
+│  Component metadata: src/components/prompt-card/component.yml
+│  Source file: src/components/prompt-card/index.jsx
+│  CSS file: src/components/prompt-card/index.css
+│
+└  Scaffold completed

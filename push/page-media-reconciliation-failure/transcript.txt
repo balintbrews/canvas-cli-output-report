@@ -1,0 +1,27 @@
+$ canvas push --yes --no-content-templates --no-regions
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 1 create
+│  Pages: 1 create
+│
+◇  Pushed components
+│
+│  Created: button
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+▲  Pushed pages
+│
+│  Failed
+│    ✗ Media page (pages/media.json)
+│      elements.hero.props.image:
+│      Unreconciled external media URL "https://example.com/photo.jpg". Run `canvas reconcile-media` to resolve.
+│
+│  Not started
+│    Pages: 1 create
+│
+└  ✗ Push incomplete

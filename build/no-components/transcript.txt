@@ -1,0 +1,9 @@
+$ canvas build --yes
+
+┌   Drupal Canvas  build
+│
+◇  Discovered components
+│
+▲  No components found. Nothing to build.
+│
+└  Nothing to build

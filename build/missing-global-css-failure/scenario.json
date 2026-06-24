@@ -1,0 +1,59 @@
+{
+  "command": "build",
+  "scenario": {
+    "slug": "missing-global-css-failure",
+    "title": "Missing global CSS failure",
+    "outputPath": "A configured global CSS path that does not exist reports a command-level error and exits nonzero."
+  },
+  "status": "passed",
+  "cli": {
+    "visibleCommand": "canvas build --yes",
+    "command": "CANVAS_SITE_URL=<site-url> CANVAS_CLIENT_ID=cli CANVAS_CLIENT_SECRET=<redacted> node packages/cli/dist/index.js build --yes",
+    "env": {
+      "CANVAS_SITE_URL": "http://canvas-cli-output.localhost",
+      "CANVAS_CLIENT_ID": "cli",
+      "CANVAS_CLIENT_SECRET": "<redacted>"
+    },
+    "cwd": "artifacts/cli-output/build/missing-global-css-failure/workspace"
+  },
+  "expectedExitCode": 1,
+  "exitCode": 1,
+  "checkpoints": [
+    {
+      "checkpoint": "Canvas build",
+      "found": true
+    },
+    {
+      "checkpoint": "Discovered components",
+      "found": true
+    },
+    {
+      "checkpoint": "Build failed",
+      "found": true
+    },
+    {
+      "checkpoint": "Missing local Tailwind CSS file",
+      "found": true
+    },
+    {
+      "checkpoint": "globalCssPath",
+      "found": true
+    }
+  ],
+  "artifacts": {
+    "directory": "artifacts/cli-output/build/missing-global-css-failure",
+    "transcript": "artifacts/cli-output/build/missing-global-css-failure/transcript.txt",
+    "screen": "artifacts/cli-output/build/missing-global-css-failure/screen.png",
+    "video": null,
+    "recording": "artifacts/cli-output/build/missing-global-css-failure/run.termctrl",
+    "metadata": "artifacts/cli-output/build/missing-global-css-failure/scenario.json",
+    "resetLog": null,
+    "setupLogs": [],
+    "preRunLogs": [],
+    "interactions": null
+  },
+  "setup": [],
+  "preRun": [],
+  "startedAt": "2026-06-24T08:07:31.967Z",
+  "endedAt": "2026-06-24T08:07:33.667Z"
+}

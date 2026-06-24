@@ -1,0 +1,20 @@
+$ canvas build --yes
+
+┌   Drupal Canvas  build
+│
+◇  Discovered components
+│
+▲  Multiple JavaScript entry files found for component.yml. Using index.ts by extension precedence. (/Users/balint/Proje
+cts/canvas-cli-output-verifier/artifacts/cli-output/build/discovery-warning-success/workspace/src/components/dup/compone
+nt.yml)
+│
+◇  Built components
+│
+│  Succeeded: dup
+│
+│  Built assets
+│  Tailwind CSS
+│
+●  Generated canvas-manifest.json — 0 vendor packages, 0 local imports
+│
+└  Build completed

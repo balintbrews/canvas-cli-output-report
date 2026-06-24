@@ -1,0 +1,15 @@
+$ canvas push --yes --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+●  No components found. Skipping component and global CSS push.
+│
+│  Plan
+│  Global regions: 1 create, 2 delete
+│
+◇  Pushed global regions
+│
+│  Deleted: footer, header
+│  Created: sidebar_first
+│
+└  ✓ Push completed

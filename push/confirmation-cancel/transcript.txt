@@ -1,0 +1,11 @@
+$ canvas push --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 2 create
+│  Global regions: 2 delete
+│
+◇  Push these changes to http://canvas-env.ddev.site?
+│  No
+└  Operation cancelled

@@ -1,0 +1,26 @@
+$ canvas push --yes --no-pages --no-content-templates
+
+┌   Drupal Canvas  push
+│
+│  Plan
+│  Components: 2 create
+│  Global regions: 2 delete
+│
+◇  Pushed components
+│
+│  Created: button, card
+│
+◇  Pushed dependencies
+│
+│  Local: @/components/card/hero.webp, @/lib/banner.jpg, @/lib/format
+│  Third-party: lodash-es
+│
+◇  Pushed assets
+│
+│  Global CSS (Tailwind CSS build)
+│
+◇  Pushed global regions
+│
+│  Deleted: footer, header
+│
+└  ✓ Push completed

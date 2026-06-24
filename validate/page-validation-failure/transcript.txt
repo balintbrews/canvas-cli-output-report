@@ -1,0 +1,17 @@
+$ canvas validate
+
+┌   Drupal Canvas  validate
+│
+◇  Validated components
+│
+◇  Validated pages
+│
+│  Components
+│  Valid: button, card
+│
+│  Pages
+│  Failed
+│    ✗ pages/missing-title.json
+│      must have required property 'title'
+│
+└  Validation failed

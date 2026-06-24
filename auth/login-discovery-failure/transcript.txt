@@ -1,0 +1,13 @@
+$ canvas login --site-url http://127.0.0.1:9
+
+┌   Drupal Canvas  login
+│
+▲  Discovery failed
+│
+│  Failed
+│    ✗ Discovery failed
+│      Could not reach http://127.0.0.1:9.
+│
+│      Check your site URL and network connection.
+│
+└  Login failed
